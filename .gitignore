@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# База даних ІС (містить хеші паролів) – не публікуємо
+data/farm.db
